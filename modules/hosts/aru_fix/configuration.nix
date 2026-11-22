@@ -47,6 +47,8 @@
         prismlauncher
         olympus
         signal-desktop
+        fluxer-canary-bin
+        pince
       ];
     };
 
