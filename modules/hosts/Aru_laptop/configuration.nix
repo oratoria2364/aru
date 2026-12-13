@@ -3,6 +3,7 @@
     imports = [
       self.nixosModules.Aru_laptopHardware
       self.nixosModules.feature-base
+      self.nixosModules.feature-steam
     ];
 
   networking.hostName = "Aru_laptop"; # Define your hostname.
@@ -33,7 +34,6 @@
   # You can use https://search.nixos.org/ to find more packages (and options).
   environment.systemPackages = with pkgs; [
     vesktop
-    steam
     vlc
     libreoffice
     opencode
