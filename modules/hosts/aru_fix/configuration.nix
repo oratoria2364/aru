@@ -8,6 +8,7 @@
     imports = [
       self.nixosModules.Aru_fixHardware
       self.nixosModules.feature-base
+      self.nixosModules.feature-steam
       self.nixosModules.feature-vr
       inputs.roxysu.nixosModules.default
     ];
@@ -49,14 +50,6 @@
         signal-desktop
         fluxer-canary-bin
         pince
-      ];
-    };
-
-    programs.steam = {
-      enable = true;
-
-      extraCompatPackages = with pkgs; [
-        proton-ge-bin
       ];
     };
 

@@ -1,9 +1,18 @@
 { self, ... }: {
   flake.nixosModules.feature-base = { pkgs, ... }: {
-    # Use the systemd-boot EFI boot loader.
-    boot.loader = {
-      systemd-boot.enable = true;
-      efi.canTouchEfiVariables = true;
+    boot = {
+      kernel = {
+        # Prefer compressing cold pages into zram over dropping page cache.
+        sysctl."vm.swappiness" = 190;
+      };
+
+      kernelPackages = pkgs.linuxPackages_zen;
+
+      # Use the systemd-boot EFI boot loader.
+      loader = {
+        systemd-boot.enable = true;
+        efi.canTouchEfiVariables = true;
+      };
     };
 
     console.keyMap = "fr";
@@ -103,5 +112,15 @@
 
     # Set your time zone.
     time.timeZone = "Europe/Paris";
+
+    # Weekly TRIM for SSDs.
+    services.fstrim.enable = true;
+
+    # Compressed swap in RAM: no swap I/O on disk and swapped pages never
+    # hit persistent storage. 25% scales with RAM (16G on a 64G machine).
+    zramSwap = {
+      enable = true;
+      memoryPercent = 25;
+    };
   };
 }
