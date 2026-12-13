@@ -8,7 +8,8 @@
     wrapper-modules.url = "github:BirdeeHub/nix-wrapper-modules";
     roxysu = {
       url = "github:Yon-Luc/Roxysu";
-      inputs.nixpkgs.follows = "nixpkgs";
+      # Keep Roxysu on its own pinned nixpkgs: its flake probes electron_42,
+      # which current nixpkgs has turned into a throwing alias.
     };
     bizhawk = {
       url = "github:TASEmulators/BizHawk";
