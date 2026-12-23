@@ -3,11 +3,11 @@
     "bizhawk": {
       "flake": false,
       "locked": {
-        "lastModified": 1796938648,
-        "narHash": "sha256-goyNLLaE/zcDxbohcCcha0G0LZeiDlxVEK7EL+PqXFc=",
+        "lastModified": 1797962844,
+        "narHash": "sha256-luS+NS4qCsrpqHeiTA6nNPuofQSI5lupG5s2NE/jRYc=",
         "owner": "TASEmulators",
         "repo": "BizHawk",
-        "rev": "fc90c78bc63a41b6af394e32d019d0e15d04c4d3",
+        "rev": "b477505714cbfb0656f2022e3c904c007dbe2ab1",
         "type": "github"
       },
       "original": {
@@ -52,23 +52,23 @@
     "linux-resources": {
       "flake": false,
       "locked": {
-        "lastModified": 1793723557,
-        "narHash": "sha256-iARR/43CHO/X1ISgblD987n2QeLrZCIAU7cTcAD0UKQ=",
+        "lastModified": 1798053324,
+        "narHash": "sha256-Vjv0JlLCsCcKxjXMs5JRA57J172lqA9KI/bTUNyd2b0=",
         "type": "tarball",
-        "url": "https://github.com/Yon-Luc/Roxysu/releases/download/v0.1.23/Roxysu-0.1.23-linux-x64-resources.tar.gz"
+        "url": "https://github.com/Yon-Luc/Roxysu/releases/download/v0.1.27/Roxysu-0.1.27-linux-x64-resources.tar.gz"
       },
       "original": {
         "type": "tarball",
-        "url": "https://github.com/Yon-Luc/Roxysu/releases/download/v0.1.23/Roxysu-0.1.23-linux-x64-resources.tar.gz"
+        "url": "https://github.com/Yon-Luc/Roxysu/releases/download/v0.1.27/Roxysu-0.1.27-linux-x64-resources.tar.gz"
       }
     },
     "nixpkgs": {
       "locked": {
-        "lastModified": 1796840808,
-        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
+        "lastModified": 1797460341,
+        "narHash": "sha256-NxW4dvb9hbBje56jymYsBWiG0ychvcbDJknuLDnO7zE=",
         "owner": "nixos",
         "repo": "nixpkgs",
-        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
+        "rev": "23bf3288d87fd6d46b0f2ef6e7050b770839f5d6",
         "type": "github"
       },
       "original": {
@@ -95,11 +95,11 @@
     },
     "nixpkgs_2": {
       "locked": {
-        "lastModified": 1793540411,
-        "narHash": "sha256-fiPJ88izTVucjeo2EQ3jk4aWmLg03I1D4vxnX2QjEgE=",
+        "lastModified": 1796840808,
+        "narHash": "sha256-CiN1yJeCXmymj87irCF6TEvUCqZU7dRwN0C91bQ5t/Y=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "0bb2eedc20e4739f29e8045034f2828ad7054f8f",
+        "rev": "a349d4b3ce421fa2a68b233bf13609665ebf0884",
         "type": "github"
       },
       "original": {
@@ -111,11 +111,11 @@
     },
     "nixpkgs_3": {
       "locked": {
-        "lastModified": 1796090349,
-        "narHash": "sha256-5srci57zsJ5GoJXaLjCpxTUI/D8FJTt+uDCcC4gMcC0=",
+        "lastModified": 1796739320,
+        "narHash": "sha256-rBwpUr767wnbGsb/7X+EfDzkbY//HPduw1gSK2M5jGI=",
         "owner": "NixOS",
         "repo": "nixpkgs",
-        "rev": "478c8314389ef60a6286b825d8ab363ab62f73bd",
+        "rev": "9215894a320ddc5c43b6bae70a5aee66b7fe061a",
         "type": "github"
       },
       "original": {
@@ -141,11 +141,11 @@
         "nixpkgs": "nixpkgs_2"
       },
       "locked": {
-        "lastModified": 1793723688,
-        "narHash": "sha256-L8c14oTdnNirDG6W7pm3hrjB8+j4ztt+vegebbRZHuA=",
+        "lastModified": 1798053410,
+        "narHash": "sha256-LVW5A1RVMlyzfxk0u75avrqLte7DqVWeRlcsi4IGpG4=",
         "owner": "Yon-Luc",
         "repo": "Roxysu",
-        "rev": "bc3eb6be1eba43cd6c146e6da42924bc1f4f83e7",
+        "rev": "1983e319e43bf8c72655e620659e1ca078010c77",
         "type": "github"
       },
       "original": {
@@ -159,11 +159,11 @@
         "nixpkgs": "nixpkgs_3"
       },
       "locked": {
-        "lastModified": 1796728926,
-        "narHash": "sha256-0prVQM1fEStnxrBCAERG3LbcqnL9bqAspq660bJvx48=",
+        "lastModified": 1797338853,
+        "narHash": "sha256-jWY3qgeVmPD37M263jTyQ5uQy+YU4+sWy8lB3MHtqfI=",
         "owner": "BirdeeHub",
         "repo": "nix-wrapper-modules",
-        "rev": "04fdf55b4aaadff729e506ad4ead2809afb6ab96",
+        "rev": "fc3e6579bb446e6bbdc8f0f11aea149e350fe8f6",
         "type": "github"
       },
       "original": {

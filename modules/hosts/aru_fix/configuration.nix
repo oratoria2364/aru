@@ -50,6 +50,7 @@
         signal-desktop
         fluxer-canary-bin
         pince
+        proton-vpn
       ];
     };
 
