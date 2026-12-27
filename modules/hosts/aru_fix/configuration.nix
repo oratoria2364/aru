@@ -1,10 +1,15 @@
 {self, inputs, ...}: {
-  flake.nixosModules.Aru_fixConfiguration = {pkgs, config, ...}: let
-    bizhawk = import inputs.bizhawk {
-      inherit pkgs;
-      system = pkgs.stdenv.hostPlatform.system;
-    };
-  in {
+  flake.nixosModules.Aru_fixConfiguration = {pkgs, config, ...}: {
+    # Disabled: bizhawk isn't needed right now, and its gtk2 dependency
+    # required the broken-package override below, which was masking real
+    # evaluation errors. To restore, wrap this module body in `let ... in`
+    # again:
+    # let
+    #   bizhawk = import inputs.bizhawk {
+    #     inherit pkgs;
+    #     system = pkgs.stdenv.hostPlatform.system;
+    #   };
+    # in {
     imports = [
       self.nixosModules.Aru_fixHardware
       self.nixosModules.feature-base
@@ -44,20 +49,22 @@
         bs-manager
         fastfetch
         archipelago
-        bizhawk.emuhawk-latest-bin
+        # bizhawk.emuhawk-latest-bin
         prismlauncher
         olympus
         signal-desktop
         fluxer-canary-bin
         pince
-        proton-vpn
+        # proton-vpn # commented: fails pythonMetadataCheckPhase on unstable; re-enable once nixpkgs b1ab9bf reaches the channel
         droidcam
       ];
     };
 
     # BizHawk (imported from inputs.bizhawk) still depends on gtk2,
     # which is marked broken until NixOS 27.05.
-    nixpkgs.config.problems.handlers."gtk+".broken = "warn";
+    # Disabled together with bizhawk: downgrading a broken-package error to a
+    # warning is not something to keep around.
+    # nixpkgs.config.problems.handlers."gtk+".broken = "warn";
 
     # DroidCam virtual webcam / phone microphone (v4l2loopback + ALSA loopback)
     boot = {
