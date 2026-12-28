@@ -83,6 +83,21 @@
       "nix-command"
     ];
 
+    # Automatic garbage collection: drop generations older than 7 days,
+    # twice a day, catching up after shutdowns.
+    nix.gc = {
+      automatic = true;
+      dates = [ "10:00" "15:00" ];
+      options = "--delete-older-than 7d";
+      persistent = true;
+    };
+
+    # Automatic store optimisation (hard-link identical files).
+    nix.optimise = {
+      automatic = true;
+      dates = [ "10:30" "15:30" ];
+    };
+
     # Install firefox.
     programs.firefox.enable = true;
 
@@ -109,6 +124,9 @@
       alsa.support32Bit = true;
       pulse.enable = true;
     };
+
+    # Restart the sound stack when audio misbehaves.
+    environment.shellAliases.fix-audio = "systemctl --user restart pipewire pipewire-pulse";
 
     # Set your time zone.
     time.timeZone = "Europe/Paris";
